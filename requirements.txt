@@ -1,2 +1,5 @@
-kagglehub
-pyspark
+# Spark processing (pyspark_part/spark_analysis.py)
+pyspark==3.5.3
+
+# Dataset download from Kaggle (read-dataset.py)
+kagglehub==1.0.3
