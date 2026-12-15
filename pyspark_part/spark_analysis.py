@@ -9,7 +9,7 @@ from pyspark.sql import functions as F
 def main():
     project_root = Path(__file__).resolve().parent.parent
     input_path = project_root / "Santa-2026" / "sources.csv"
-    output_dir = project_root / "output" / "pyspark"
+    output_dir = project_root / "outputs" / "output_spark"
     output_dir.mkdir(parents=True, exist_ok=True)
 
     spark = (
