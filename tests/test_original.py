@@ -113,7 +113,7 @@ with tempfile.TemporaryDirectory() as tmp:
     )
     check("spark script exits 0", result.returncode == 0,
           result.stderr[-500:])
-    parts = list((work / "output" / "pyspark").glob("part-*.csv"))
+    parts = list((work / "outputs" / "output_spark").glob("part-*.csv"))
     check("spark writes one part file", len(parts) == 1, str(parts))
     if parts:
         spark_lines = parts[0].read_text(encoding="utf-8").strip().split("\n")
