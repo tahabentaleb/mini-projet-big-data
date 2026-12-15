@@ -1,1 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
 .venv/
+venv/
+.ipynb_checkpoints/
+
+# Spark and Hadoop local files
+metastore_db/
+spark-warehouse/
+derby.log
+*.crc
+_SUCCESS.crc
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
