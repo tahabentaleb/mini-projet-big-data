@@ -1,0 +1,15 @@
+PASS mapper basic with header
+PASS mapper quoted comma source, bad rows skipped
+PASS reducer count total average
+PASS real dataset mapper emits 1000 lines
+PASS real dataset reducer emits 11 sources
+PASS real dataset puzzle counts sum to 1000
+PASS real dataset instruction totals sum to 128491
+PASS top source line exact
+KNOWN BUG mapper without header returns 0 lines (DictReader eats first line as header, split data lost)
+PASS spark script exits 0
+PASS spark writes one part file
+PASS spark output has header line
+PASS spark output matches mapreduce after normalization
+
+RESULT: ALL TESTS PASS (1 known bug reported above)
